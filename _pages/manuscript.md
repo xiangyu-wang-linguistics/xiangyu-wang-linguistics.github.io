@@ -21,8 +21,9 @@ In this paper, I argue that Mandarin verb doubling (VD)<sup id="vd-reference"><a
 [Download extended manuscript (PDF, 20 pages)](/files/mandarin-verb-doubling-extended.pdf)
 
 <aside id="verb-copying" class="manuscript-note" role="doc-footnote" aria-labelledby="vd-heading" markdown="1">
-<h3 id="vd-heading">1. Verb doubling and verb copying</h3>
+<h3 id="vd-heading">1. Verb copying and verb doubling</h3>
 
+My analysis is independent of whether one adopts the traditional term <em>verb copying</em>, which has a longer history in Chinese linguistics, or the term <em>verb doubling</em>.
 I use *verb doubling* to describe two overt occurrences of the same verb without prejudging their derivation. Paul’s [LingBuzz entry](https://ling.auf.net/lingbuzz/010359) lists “verb copying (nowadays *mis-dubbed* verb ‘doubling’)” among its keywords without elaborating on the terminology.
 
 Base-generation analyses introduce the two occurrences separately (C.-R. Huang 1985, p. 138; Paul 1988, pp. 200, 208–209, 220; Shi 1996; Paul 2002, pp. 147, 149–151; Fang and Sells 2007; Hsu 2008; Ma 2016; Zhong and Feng 2020; Li 2025; Shi 2026).
