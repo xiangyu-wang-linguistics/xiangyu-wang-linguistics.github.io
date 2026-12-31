@@ -53,5 +53,74 @@ Under Paul’s Bi-uniqueness Condition, the verb licenses its selected arguments
   </div>
 </div>
 
+<h4 id="lower-verb" style="font-size: inherit; scroll-margin-top: 70px">Verbal identity in the lower predicate</h4>
+
+<p>In <a href="/files/mandarin-verb-doubling-extended.pdf#page=1">examples (1a) and (1b)</a>, the lower verb surfaces as part of a longer word. The locative construction pairs <em><b>xie</b></em> ‘write’ with <em style="white-space: nowrap"><b>xie</b>-zai-le</em>, and the directional construction pairs <em><b>san</b></em> ‘walk’ with <em style="white-space: nowrap"><b>san</b>-qu-le</em>.</p>
+
+<p><a href="https://kafai-yip.github.io/assets/docs/suffixation_CLS-62_poster_20260416.pdf">Yip and Lee (2026, examples 5 and 6)</a> report a useful parallel. The lower verb bears the experiential suffix <em style="white-space: nowrap">-guo</em> in Mandarin and <em style="white-space: nowrap">-gwo</em> in Cantonese. Only the bare verb can serve as the Mandarin topic in (a) or the Cantonese focus in (b).</p>
+
+<div class="gloss-examples">
+  <div style="flex-basis: 27em">
+    <strong>(a) Mandarin topic</strong>
+    <div class="gloss-words">
+      <span><i lang="zh-Latn">{<b>Chi</b> / *chi-guo},</i><br>eat / eat-<span class="gloss-label">exp</span></span>
+      <span><i lang="zh-Latn">ta</i><br>3<span class="gloss-label">sg</span></span>
+      <span><i lang="zh-Latn">shi</i><br>be</span>
+      <div class="gloss-words" style="margin: 0">
+        <span><i lang="zh-Latn"><b>chi</b>-guo</i><br>eat-<span class="gloss-label">exp</span></span>
+        <span><i lang="zh-Latn">zhe-wan</i><br>this-bowl</span>
+        <span><i lang="zh-Latn">mian</i><br>noodles</span>
+        <span><i lang="zh-Latn">de.</i><br><span class="gloss-label">sfp</span></span>
+      </div>
+    </div>
+    ‘As for eating, s/he has eaten this bowl of noodles.’
+  </div>
+  <div style="flex-basis: 27em">
+    <strong>(b) Cantonese focus</strong>
+    <div class="gloss-words">
+      <span><i lang="yue-Latn">Lin</i><br>even</span>
+      <span><i lang="yue-Latn">{<b>tai</b> / *tai-gwo}</i><br>read / read-<span class="gloss-label">exp</span></span>
+      <span><i lang="yue-Latn">keoi</i><br>3<span class="gloss-label">sg</span></span>
+      <span><i lang="yue-Latn">dou</i><br>also</span>
+      <span><i lang="yue-Latn">mou</i><br>not</span>
+      <div class="gloss-words" style="margin: 0">
+        <span><i lang="yue-Latn"><b>tai</b>-gwo</i><br>read-<span class="gloss-label">exp</span></span>
+        <span><i lang="yue-Latn">ni-bun</i><br>this-<span class="gloss-label">cl</span></span>
+        <span><i lang="yue-Latn">syu.</i><br>book</span>
+      </div>
+    </div>
+    ‘S/he didn’t even <strong>READ</strong> this book.’
+  </div>
+</div>
+
+<p>In the locative case, the contrast between <em>Xie, Piet shi xie-le ji-ge zi</em> ‘As for writing, Piet did write a few characters’ and <em>*Xie-zai, Piet shi xie-zai-le ji-ge zi</em> is inconclusive because both the topic and the lower predicate vary. In the second sentence, <em>ji-ge zi</em> ‘a few characters’ identifies what Piet wrote, leaving <em>zai</em> without an overt expression of location. The unacceptability of this sentence could therefore arise from the lower clause alone.</p>
+
+<p>In <em>xie-le ji-ge zi zai qiangmian</em> ‘wrote a few characters on the wall’ (<a href="/files/mandarin-verb-doubling-extended.pdf#page=3">example 5b</a>), the object separates <em>xie</em> from <em>zai</em>. I therefore use the <em>ba</em> construction in (c) to place the object <em>ji-ge zi</em> before the verb. This keeps <em>xie</em> adjacent to <em>zai</em> and allows the location <em>qiang-shang</em> ‘on the wall’ to follow <em style="white-space: nowrap">xie-zai-le</em> in both variants. Only the topic varies.</p>
+
+<div class="gloss-examples">
+  <div>
+    <strong>(c) Mandarin topic in a <em>ba</em> clause</strong>
+    <div class="gloss-words">
+      <span><i lang="zh-Latn">{<b>Xie</b> / *xie-zai},</i><br>write / write-<span class="gloss-label">loc</span></span>
+      <span><i lang="zh-Latn">Piet</i><br>Piet</span>
+      <span><i lang="zh-Latn">shi</i><br>be</span>
+      <div class="gloss-words" style="margin: 0">
+        <span><i lang="zh-Latn">ba</i><br><span class="gloss-label">ba</span></span>
+        <span><i lang="zh-Latn">ji-ge</i><br>several-<span class="gloss-label">cl</span></span>
+        <span><i lang="zh-Latn">zi</i><br>character</span>
+      </div>
+      <div class="gloss-words" style="margin: 0">
+        <span><i lang="zh-Latn"><b>xie</b>-zai-le</i><br>write-<span class="gloss-label">loc-pfv</span></span>
+        <span><i lang="zh-Latn">qiang-shang.</i><br>wall-on</span>
+      </div>
+    </div>
+    ‘As for writing, Piet did write a few characters on the wall.’
+  </div>
+</div>
+
+<p>Yip and Lee derive the higher verb by movement. I allow the Mandarin topic in (c) to be base-generated. I take formal identity between the two verbal heads to be a necessary condition for doubling. The crucial judgment in (c) is the acceptability of <em>xie</em>. Even if we set aside perfective <em style="white-space: nowrap">-le</em>, an indivisible lower verb <em style="white-space: nowrap">xie-zai</em> would leave <em>xie</em> without a match. The only topic that would satisfy identity under that analysis, <em style="white-space: nowrap">xie-zai</em>, is the one I reject.</p>
+
+<p>The contrast in (c) directly tests the locative case. If the same identity requirement holds in <a href="/files/mandarin-verb-doubling-extended.pdf#page=6">post-subject doubling</a>, an indivisible <em style="white-space: nowrap">san-qu</em> would likewise leave higher <em>san</em> without a match in <em style="white-space: nowrap">san-qu-le</em>. On my analysis, <em>xie</em> and <em>san</em> are accessible as verbal heads in syntax. Each forms a word with the corresponding spatial head later, during postsyntactic spell-out.</p>
+
 Building on movement analyses (Gouguet 2006; Cheng 2007, 2017; Lai 2021), I propose that the verb is pronounced in both copies of the fronted predicate and the selected spatial complement only in the lower copy. <a href="#vd-reference" role="doc-backlink" aria-label="Back to footnote 1 in the abstract">↩</a>
 </aside>
