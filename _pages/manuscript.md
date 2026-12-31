@@ -55,9 +55,9 @@ Under Paul’s Bi-uniqueness Condition, the verb licenses its selected arguments
 
 <h4 id="lower-verb" style="font-size: inherit; scroll-margin-top: 70px">Verbal identity in the lower predicate</h4>
 
-<p>In <a href="/files/mandarin-verb-doubling-extended.pdf#page=1">examples (1a) and (1b)</a>, the lower verb surfaces as part of a longer word. The locative construction pairs <em><b>xie</b></em> ‘write’ with <em style="white-space: nowrap"><b>xie</b>-zai-le</em>, and the directional construction pairs <em><b>san</b></em> ‘walk’ with <em style="white-space: nowrap"><b>san</b>-qu-le</em>.</p>
+<!--<p>In <a href="/files/mandarin-verb-doubling-extended.pdf#page=1">examples (1a) and (1b)</a>, the lower verb surfaces as part of a longer word. The locative construction pairs <em><b>xie</b></em> ‘write’ with <em style="white-space: nowrap"><b>xie</b>-zai-le</em>, and the directional construction pairs <em><b>san</b></em> ‘walk’ with <em style="white-space: nowrap"><b>san</b>-qu-le</em>.</p>-->
 
-<p><a href="https://kafai-yip.github.io/assets/docs/suffixation_CLS-62_poster_20260416.pdf">Yip and Lee (2026, examples 5 and 6)</a> report a useful parallel. The lower verb bears the experiential suffix <em style="white-space: nowrap">-guo</em> in Mandarin and <em style="white-space: nowrap">-gwo</em> in Cantonese. Only the bare verb can serve as the Mandarin topic in (a) or the Cantonese focus in (b).</p>
+<p><a href="https://kafai-yip.github.io/assets/docs/suffixation_CLS-62_poster_20260416.pdf">Yip and Lee (2026, examples 5 and 6)</a> report a parallel. The lower verb bears the experiential suffix <em style="white-space: nowrap">-guo</em> in Mandarin and <em style="white-space: nowrap">-gwo</em> in Cantonese. Only the bare verb can serve as the Mandarin topic in (a) or the Cantonese focus in (b).</p>
 
 <div class="gloss-examples">
   <div style="flex-basis: 27em">
@@ -93,7 +93,7 @@ Under Paul’s Bi-uniqueness Condition, the verb licenses its selected arguments
   </div>
 </div>
 
-<p>In the locative case, the contrast between <em>Xie, Piet shi xie-le ji-ge zi</em> ‘As for writing, Piet did write a few characters’ and <em>*Xie-zai, Piet shi xie-zai-le ji-ge zi</em> is inconclusive because both the topic and the lower predicate vary. In the second sentence, <em>ji-ge zi</em> ‘a few characters’ identifies what Piet wrote, leaving <em>zai</em> without an overt expression of location. The unacceptability of this sentence could therefore arise from the lower clause alone.</p>
+<!-- <p>In the locative case, the contrast between <em>Xie, Piet shi xie-le ji-ge zi</em> ‘As for writing, Piet did write a few characters’ and <em>*Xie-zai, Piet shi xie-zai-le ji-ge zi</em> is inconclusive because both the topic and the lower predicate vary. In the second sentence, <em>ji-ge zi</em> ‘a few characters’ identifies what Piet wrote, leaving <em>zai</em> without an overt expression of location. The unacceptability of this sentence could therefore arise from the lower clause alone.</p> -->
 
 <p>In <em>xie-le ji-ge zi zai qiangmian</em> ‘wrote a few characters on the wall’ (<a href="/files/mandarin-verb-doubling-extended.pdf#page=3">example 5b</a>), the object separates <em>xie</em> from <em>zai</em>. I therefore use the <em>ba</em> construction in (c) to place the object <em>ji-ge zi</em> before the verb. This keeps <em>xie</em> adjacent to <em>zai</em> and allows the location <em>qiang-shang</em> ‘on the wall’ to follow <em style="white-space: nowrap">xie-zai-le</em> in both variants. Only the topic varies.</p>
 
