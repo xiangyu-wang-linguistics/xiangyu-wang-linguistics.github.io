@@ -16,7 +16,7 @@ Proceedings of the [**28th Seoul International Conference on Generative Grammar 
 
 In this paper, I argue that Mandarin verb doubling (VD)<sup id="vd-reference"><a href="#verb-copying" role="doc-noteref" aria-label="Footnote 1 on verb doubling and verb copying">1</a></sup> with locative and directional spatial phrases (SpXPs) provides evidence for a division of labour between syntax and postsyntax in the derivation of doubling effects. The central empirical diagnostic comes from the distribution of SpXPs and from their effects on event interpretation. When a predicate selects locative or directional material as a complement, the selected SpXP patterns differently from an ordinary modifier, revealing a complement-modifier asymmetry. This pattern extends recent analyses of Mandarin VD (Lai 2021; Lai 2024; Yan 2025; Meadows and Yan 2023), which focus primarily on doubling configurations in which this asymmetry is not at issue. Building on the view that predicate fronting can permit multiple copy realisation (Landau 2006), I propose that locative and directional VD are derived by predicate fronting in syntax, followed by postsyntactic operations that determine which portions of the higher and lower copies are pronounced. This analysis predicts the range of Mandarin VD patterns involving SpXPs and other types of postverbal material.
 
-[Download manuscript (PDF, 10 pages)](/files/SICOGG28_JulyLingBuzz.pdf)
+<!--[Download manuscript (PDF, 10 pages)](/files/SICOGG28_JulyLingBuzz.pdf)-->
 
 [Download extended manuscript (PDF, 20 pages)](/files/mandarin-verb-doubling-extended.pdf)
 
