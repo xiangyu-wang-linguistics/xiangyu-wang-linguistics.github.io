@@ -9,7 +9,8 @@ redirect_from:
   - /about.html
 ---
 
-Hello! My name is Xiangyu Wang (/ɕjɑŋ.y wɑŋ/).
+Hello! My name is Xiangyu Wang (/ɕjɑŋ.y wɑŋ/).<br>
+The *yu* in *Xiangyu* has the same vowel [y] as French <i lang="fr">eu</i>, the past participle of <i lang="fr">avoir</i>.
 
 I graduated from the University of Oxford with an MPhil in Linguistics, Philology and Phonetics, a two-year master's degree. My research interests are in syntax, semantics, and language acquisition. Broadly, I am interested in how patterns predicted by syntactic and semantic theory surface not only in controlled, linguist-trimmed datasets, but also in large-scale corpora and in (developing) minds.
 
